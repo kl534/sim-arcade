@@ -30,7 +30,7 @@ fetch("https://api.github.com/repos/kl534/sim-arcade/releases/latest")
     const zip = r.assets.find(a => a.name === "SimGolfArcade-win64.zip");
     if (!zip) return;
     const size = Math.round(zip.size / 1e6);
-    document.getElementById("version").textContent = `For Windows, your projector, and the FlightScope Mevo+ · ${r.tag_name} · ${size} MB`;
+    document.getElementById("version").textContent = `${r.tag_name} · ${size} MB`;
     document.getElementById("file").textContent = `${r.tag_name} for 64-bit Windows, ${size} MB. Unzip and play.`;
   })
   .catch(() => {});
