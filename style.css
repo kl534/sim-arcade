@@ -46,6 +46,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:4px solid var
 .dots button[aria-pressed=true],.chips button[aria-pressed=true]{background:var(--sun)}
 
 .dots button{padding:6px 11px;font-size:15px}
+.dots a{display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:6px 18px;background:var(--ink);color:#fff;font-weight:800;font-size:16px;border:3px solid var(--line);border-radius:999px;text-decoration:none}
+.dots a:hover{text-decoration:underline;text-underline-offset:4px}
 
 .feature{padding:clamp(48px,7vw,100px) 0}
 .feature .wrap{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(28px,5vw,72px);align-items:center}
