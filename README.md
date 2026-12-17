@@ -1,0 +1,10 @@
+# Sim Golf Arcade
+
+Free party games for your golf simulator, played with real swings. For Windows and the FlightScope Mevo+.
+
+**[Website](https://kl534.github.io/sim-arcade/)** · **[Download](https://github.com/kl534/sim-arcade/releases/latest)** · **[Discord](https://discord.gg/7thf52ng)**
+
+This repository holds the website and the downloads. Found a bug, or have an idea for a game?
+Tell us on [Discord](https://discord.gg/7thf52ng).
+
+Sim Golf Arcade is an independent project. It isn't made, endorsed, or supported by FlightScope.

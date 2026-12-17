@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sim Golf Arcade: party games for your golf simulator</title>
+<meta name="description" content="Turn your projector screen into game night. Free golf simulator party games for Windows and the FlightScope Mevo+, played with real swings by up to 8 players.">
+<meta property="og:title" content="Sim Golf Arcade">
+<meta property="og:description" content="Free party games for your golf simulator’s projector screen, played with real swings.">
+<meta property="og:image" content="https://kl534.github.io/sim-arcade/img/share.jpg">
+<meta property="og:url" content="https://kl534.github.io/sim-arcade/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://kl534.github.io/sim-arcade/">
+<link rel="icon" href="img/icon.png">
+<link rel="preload" href="fonts/LilitaOne-Regular.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="fonts/Bungee.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav">
+  <a class="logo" href="#top"><img src="img/icon.png" alt="" width="48" height="48"><span>Sim Golf <b>Arcade</b></span></a>
+  <nav><a href="#games">Games</a><a href="#setup">Setup</a><a href="#faq">FAQ</a><a href="https://discord.gg/7thf52ng">Discord</a><a class="btn small" href="https://github.com/kl534/sim-arcade/releases/latest/download/SimGolfArcade-win64.zip">Download</a></nav>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <svg class="sky" viewBox="0 0 1440 700" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+      <circle cx="1270" cy="120" r="74" fill="#ffd23f"/><circle cx="1270" cy="120" r="108" fill="#ffd23f" opacity=".25"/>
+      <g fill="#fff"><path transform="translate(500 -70)" d="M90 170a34 34 0 0 1 58-26 46 46 0 0 1 86 12 30 30 0 0 1 6 60H110a24 24 0 0 1-20-46z"/><path d="M1010 92a24 24 0 0 1 42-18 34 34 0 0 1 62 10 21 21 0 0 1 4 42h-92a18 18 0 0 1-16-34z" opacity=".9"/></g>
+      <path d="M0 560C200 480 420 500 640 550s520 50 800-50v200H0z" fill="#7ccf5f"/>
+      <path d="M0 640c260-60 520-50 800-10s460 20 640-30v100H0z" fill="#49b04b"/>
+    </svg>
+    <div class="wrap">
+      <div class="pitch">
+        <h1>Turn your projector screen into game night</h1>
+        <p>Tee up, swing, and watch your ball fly into the game. Storm a castle, smash a junkyard, or play baseball with a 7-iron, all in your own golf simulator.</p>
+        <p class="cta"><a class="btn" href="https://github.com/kl534/sim-arcade/releases/latest/download/SimGolfArcade-win64.zip">Download free for Windows</a><a class="more" href="#games">See the games</a></p>
+        <p class="note" id="version">For Windows, your projector, and the FlightScope Mevo+</p>
+      </div>
+      <div class="bay">
+        <div class="sim">
+          <svg class="room" viewBox="0 0 800 640" aria-hidden="true">
+            <defs>
+              <linearGradient id="turf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fe07a"/><stop offset=".35" stop-color="#4fb554"/><stop offset="1" stop-color="#2f8f45"/></linearGradient>
+              <linearGradient id="wl" x1="0" x2="1"><stop offset="0" stop-color="#14264b"/><stop offset="1" stop-color="#34528f"/></linearGradient>
+              <linearGradient id="wr" x1="1" x2="0"><stop offset="0" stop-color="#14264b"/><stop offset="1" stop-color="#34528f"/></linearGradient>
+              <linearGradient id="ceil" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f1d3b"/><stop offset="1" stop-color="#2a447c"/></linearGradient>
+            </defs>
+            <path d="M0 0H800L728 84H72z" fill="url(#ceil)"/>
+            <path d="M0 0L72 84V462L0 640z" fill="url(#wl)"/>
+            <path d="M800 0L728 84V462L800 640z" fill="url(#wr)"/>
+            <path d="M72 84H728V462H72z" fill="#f4f6fa"/>
+            <path d="M72 462H728L800 640H0z" fill="url(#turf)"/>
+            <path d="M232 520H568L612 622H188z" fill="#1f6e38"/><path d="M240 526H560L600 615H200z" fill="#3da552"/>
+            <path d="M398 526h4l3 89h-10z" fill="#fff" opacity=".7"/>
+            <ellipse cx="486" cy="590" rx="24" ry="6" fill="#14532a" opacity=".55"/>
+            <path d="M462 588l5-18h-10z" fill="#ff7357"/><circle cx="462" cy="558" r="15" fill="#fff"/><path d="M462 573a15 15 0 0 0 13-23 17 17 0 0 1-25 17 15 15 0 0 0 12 6z" fill="#cfd8e6"/>
+          </svg>
+          <div class="screen">
+          <img src="img/chip.webp" alt="Chip Shot Circus: A fairground hole with circus tents" class=on width="960" height="540">
+          <img src="img/baseball.webp" alt="Gap Hitter: A ballpark with fielders and a scoreboard" loading=lazy width="960" height="540">
+          <img src="img/junkyard.webp" alt="Junkyard Crash: A junkyard full of bottles and old cars" loading=lazy width="960" height="540">
+          <img src="img/space.webp" alt="Space Drive: A driving range on the Moon with Earth overhead" loading=lazy width="960" height="540">
+          <img src="img/pets.webp" alt="Cats vs Dogs: A street full of hiding places outside the dogs’ house" loading=lazy width="960" height="540">
+          </div>
+          <svg class="room beam" viewBox="0 0 800 640" aria-hidden="true">
+            <defs><linearGradient id="ray" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffbe0" stop-opacity=".8"/><stop offset=".22" stop-color="#fffbe0" stop-opacity=".26"/><stop offset=".75" stop-color="#fffbe0" stop-opacity="0"/></linearGradient></defs>
+            <path d="M388 56H412L720 92V452H80V92z" fill="url(#ray)"/>
+            <path d="M394 0h12v16h-12z" fill="#8b99b5"/><path d="M348 14h104a8 8 0 0 1 8 8v26a8 8 0 0 1-8 8H348a8 8 0 0 1-8-8V22a8 8 0 0 1 8-8z" fill="#fff"/><path d="M340 40h120v8a8 8 0 0 1-8 8H348a8 8 0 0 1-8-8z" fill="#cfd8e6"/>
+            <path d="M352 24h26M352 31h26" stroke="#8b99b5" stroke-width="3"/><circle cx="446" cy="27" r="4" fill="#49b04b"/><path d="M384 56h32l-5 7h-22z" fill="#ffe98a"/>
+          </svg>
+        </div>
+        <div class="dots" role="group" aria-label="Choose a game to show">
+          <button type="button" aria-pressed="true">Chip Shot Circus</button>
+          <button type="button" aria-pressed="false">Gap Hitter</button>
+          <button type="button" aria-pressed="false">Junkyard Crash</button>
+          <button type="button" aria-pressed="false">Space Drive</button>
+          <button type="button" aria-pressed="false">Cats vs Dogs</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="feature sun">
+    <div class="wrap">
+      <div class="encl"><svg class="box" viewBox="0 0 840 560" aria-hidden="true">
+          <path d="M26 14H814L786 38H54z" fill="url(#ceil)"/><path d="M26 14L54 38V464L26 520z" fill="url(#wl)"/><path d="M814 14L786 38V464L814 520z" fill="url(#wr)"/>
+          <path d="M54 38H786V464H54z" fill="#1b2f5c"/>
+          <path d="M54 462H786L840 556H0z" fill="url(#turf)"/>
+          <path d="M62 44H778V462H62z" fill="#f7f9fc"/>
+          <path d="M72 47V39M130 47V39M188 47V39M246 47V39M304 47V39M362 47V39M420 47V39M478 47V39M536 47V39M594 47V39M652 47V39M710 47V39M768 47V39M67 74H58M773 74H782M67 131H58M773 131H782M67 188H58M773 188H782M67 245H58M773 245H782M67 302H58M773 302H782M67 359H58M773 359H782M67 416H58M773 416H782" stroke="#ff7357" stroke-width="3"/><path d="M69 49a3 3 0 1 0 6 0a3 3 0 1 0-6 0M127 49a3 3 0 1 0 6 0a3 3 0 1 0-6 0M185 49a3 3 0 1 0 6 0a3 3 0 1 0-6 0M243 49a3 3 0 1 0 6 0a3 3 0 1 0-6 0M301 49a3 3 0 1 0 6 0a3 3 0 1 0-6 0M359 49a3 3 0 1 0 6 0a3 3 0 1 0-6 0M417 49a3 3 0 1 0 6 0a3 3 0 1 0-6 0M475 49a3 3 0 1 0 6 0a3 3 0 1 0-6 0M533 49a3 3 0 1 0 6 0a3 3 0 1 0-6 0M591 49a3 3 0 1 0 6 0a3 3 0 1 0-6 0M649 49a3 3 0 1 0 6 0a3 3 0 1 0-6 0M707 49a3 3 0 1 0 6 0a3 3 0 1 0-6 0M765 49a3 3 0 1 0 6 0a3 3 0 1 0-6 0M66 74a3 3 0 1 0 6 0a3 3 0 1 0-6 0M66 131a3 3 0 1 0 6 0a3 3 0 1 0-6 0M66 188a3 3 0 1 0 6 0a3 3 0 1 0-6 0M66 245a3 3 0 1 0 6 0a3 3 0 1 0-6 0M66 302a3 3 0 1 0 6 0a3 3 0 1 0-6 0M66 359a3 3 0 1 0 6 0a3 3 0 1 0-6 0M66 416a3 3 0 1 0 6 0a3 3 0 1 0-6 0M768 74a3 3 0 1 0 6 0a3 3 0 1 0-6 0M768 131a3 3 0 1 0 6 0a3 3 0 1 0-6 0M768 188a3 3 0 1 0 6 0a3 3 0 1 0-6 0M768 245a3 3 0 1 0 6 0a3 3 0 1 0-6 0M768 302a3 3 0 1 0 6 0a3 3 0 1 0-6 0M768 359a3 3 0 1 0 6 0a3 3 0 1 0-6 0M768 416a3 3 0 1 0 6 0a3 3 0 1 0-6 0" fill="#14264b"/>
+          <path d="M12 6H828V530H804V30H36V530H12z" fill="#14264b"/><path d="M18 12H822V17H18z" fill="#3b5690"/><path d="M18 17h5V524h-5z" fill="#3b5690"/>
+          <path d="M6 526H42V538H6zM798 526H834V538H798z" fill="#0c1833"/>
+          <ellipse cx="604" cy="524" rx="18" ry="4.500" fill="#14532a" opacity=".5"/><circle cx="592" cy="514" r="11" fill="#fff"/><path d="M592 525a11 11 0 0 0 10-17 13 13 0 0 1-19 13 11 11 0 0 0 9 4z" fill="#cfd8e6"/>
+        </svg><img src="img/siege-night.webp" alt="A goblin fort on a spooky night in Goblin Siege" width="960" height="540" loading="lazy"></div>
+      <div>
+        <h2>Real swings, ridiculous results</h2>
+        <p>Your launch monitor measures the shot. The game decides what it does. A pure 9-iron brings down a tower of goblins, and a slice can still smash somebody’s window.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="games" id="games">
+    <div class="wrap">
+      <h2>Pick tonight’s game</h2>
+      <div class="chips" role="group" aria-label="Filter the games"><button type="button" data-f="" aria-pressed="true">All games</button><button type="button" data-f="team" aria-pressed="false">Teams</button><button type="button" data-f="smash" aria-pressed="false">Smash things</button><button type="button" data-f="turns" aria-pressed="false">Take turns</button><button type="button" data-f="skill" aria-pressed="false">Skill and practice</button></div>
+      <ul class="grid">
+      <li class="card" data-g="smash">
+        <img src="img/castle.webp" alt="A fireball hitting a stone castle" width="960" height="540" loading="lazy">
+        <div><h3>Castle Smash</h3><p>Every shot becomes a fireball. Aim for the gate, the towers, or the keep, and score for every block you knock down.</p><small>40–200 yd · 10 shots each</small></div>
+      </li>
+      <li class="card" data-g="smash team">
+        <img src="img/siege.webp" alt="Goblins perched on a wobbly wooden fort" width="960" height="540" loading="lazy">
+        <div><h3>Goblin Siege</h3><p>Topple a rickety goblin fort as a team. Take out the right pole and the rest comes down. Grab bombs and giant boulders from the chests.</p><small>40–150 yd · everyone together</small></div>
+      </li>
+      <li class="card" data-g="smash">
+        <img src="img/junkyard.webp" alt="A junkyard full of bottles and old cars" width="960" height="540" loading="lazy">
+        <div><h3>Junkyard Crash</h3><p>Launch a giant bowling ball at bottles, jars, bulbs, and windows. Break more in one roll for bigger multipliers, and chase the golden bottle.</p><small>40–150 yd · 10 balls each</small></div>
+      </li>
+      <li class="card" data-g="team">
+        <img src="img/baseball.webp" alt="A ballpark with fielders and a scoreboard" width="960" height="540" loading="lazy">
+        <div><h3>Gap Hitter</h3><p>Baseball, with your golf swing at the plate. Your ball’s real flight decides the play, so hit it where the fielders aren’t.</p><small>Fence at 60–250 yd · 1–9 innings</small></div>
+      </li>
+      <li class="card" data-g="team">
+        <img src="img/pets.webp" alt="A street full of hiding places outside the dogs’ house" width="960" height="540" loading="lazy">
+        <div><h3>Cats vs Dogs</h3><p>Burglars in fur coats are after your treasures. Pick a side and scare them off with something silly before they reach the house.</p><small>20–200 yd · everyone together</small></div>
+      </li>
+      <li class="card" data-g="team">
+        <img src="img/four.webp" alt="A giant blue board of red and yellow discs" width="960" height="540" loading="lazy">
+        <div><h3>Four-Row Flip</h3><p>Shoot over a giant board to drop your team’s disc. Four in a row wins, and a good wedge has never been so tactical.</p><small>20–50 yd · teams or vs computer</small></div>
+      </li>
+      <li class="card" data-g="team">
+        <img src="img/tictactoe.webp" alt="A tic-tac-toe grid dug into a beach" width="960" height="540" loading="lazy">
+        <div><h3>Beach Tic-Tac-Toe</h3><p>Land on a square in the sand to claim it. Three in a row wins, if the trenches don’t catch you first.</p><small>50–150 yd · teams or vs computer</small></div>
+      </li>
+      <li class="card" data-g="turns">
+        <img src="img/darts.webp" alt="A giant dartboard floating on a lake" width="960" height="540" loading="lazy">
+        <div><h3>Lake Darts</h3><p>A giant dartboard floats on a lake, and every shot is a dart. Play High Score, 301, or Baseball.</p><small>30–150 yd · 3 darts a turn</small></div>
+      </li>
+      <li class="card" data-g="turns">
+        <img src="img/bins.webp" alt="A golf ball dropping into a round bin on a field" width="960" height="540" loading="lazy">
+        <div><h3>Bin Blitz</h3><p>Drop balls into bins around the field. The far ones are worth more, and a clipped rim bounces out.</p><small>30–240 yd · 5 to 20 shots</small></div>
+      </li>
+      <li class="card" data-g="turns">
+        <img src="img/chip.webp" alt="A fairground hole with circus tents" width="960" height="540" loading="lazy">
+        <div><h3>Chip Shot Circus</h3><p>Hit the glowing target and the circus does the rest: drums, cannons, dominoes, and a ghost train carry your ball to the cup.</p><small>18 holes · lowest total wins</small></div>
+      </li>
+      <li class="card" data-g="turns">
+        <img src="img/island.webp" alt="Palm-covered islands in a blue sea" width="960" height="540" loading="lazy">
+        <div><h3>Kitty Island Escape</h3><p>Help a little cat leap island to island, one shot per leap. Miss and it’s a splash. Parachutes, yarn, and bouncy balls save the day.</p><small>100–1,000 yd journey · fewest hits</small></div>
+      </li>
+      <li class="card" data-g="turns">
+        <img src="img/estates.webp" alt="A toy town built on a driving range" width="960" height="540" loading="lazy">
+        <div><h3>Fairway Estates</h3><p>Land on a lot to buy it, build it up from a house to a tower, and collect rent when your friends drop in.</p><small>25–200 yd · last owner standing</small></div>
+      </li>
+      <li class="card" data-g="turns">
+        <img src="img/ring.webp" alt="A range flooded with glowing lava" width="960" height="540" loading="lazy">
+        <div><h3>Ring of Fire</h3><p>The range is a lava pit. Raise a safe island with two shots, then watch everyone else try to land on it.</p><small>Last one standing</small></div>
+      </li>
+      <li class="card" data-g="turns">
+        <img src="img/horse.webp" alt="A golf green with bunkers and a flag" width="960" height="540" loading="lazy">
+        <div><h3>H-O-R-S-E</h3><p>Pick a green and hold it. Everyone else has to hold it too, or take a letter.</p><small>30–230 yd · PIG, GOLF, or HORSE</small></div>
+      </li>
+      <li class="card" data-g="skill">
+        <img src="img/climb.webp" alt="A giant speedometer on a driving range" width="960" height="540" loading="lazy">
+        <div><h3>One-Up</h3><p>Every shot has to match or beat the last. Come up short and your climb is over.</p><small>Carry, club speed, or ball speed</small></div>
+      </li>
+      <li class="card" data-g="skill">
+        <img src="img/flight.webp" alt="A giant launch-angle gauge on a range" width="960" height="540" loading="lazy">
+        <div><h3>Flight Control</h3><p>The game calls one of your clubs and a launch window. Flight it on command while a giant protractor keeps you honest.</p><small>Your own clubs · 5 to 15 targets</small></div>
+      </li>
+      <li class="card" data-g="skill">
+        <img src="img/space.webp" alt="A driving range on the Moon with Earth overhead" width="960" height="540" loading="lazy">
+        <div><h3>Space Drive</h3><p>See how far your real shot would go on the Moon, on Mars, or in the crushing air of Venus.</p><small>9 worlds · free range</small></div>
+      </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="feature night">
+    <div class="wrap">
+      <div class="encl"><svg class="box" viewBox="0 0 840 560" aria-hidden="true">
+          <path d="M26 14H814L786 38H54z" fill="url(#ceil)"/><path d="M26 14L54 38V464L26 520z" fill="url(#wl)"/><path d="M814 14L786 38V464L814 520z" fill="url(#wr)"/>
+          <path d="M54 38H786V464H54z" fill="#1b2f5c"/>
+          <path d="M54 462H786L840 556H0z" fill="url(#turf)"/>
+          <path d="M62 44H778V462H62z" fill="#f7f9fc"/>
+          <path d="M72 47V39M130 47V39M188 47V39M246 47V39M304 47V39M362 47V39M420 47V39M478 47V39M536 47V39M594 47V39M652 47V39M710 47V39M768 47V39M67 74H58M773 74H782M67 131H58M773 131H782M67 188H58M773 188H782M67 245H58M773 245H782M67 302H58M773 302H782M67 359H58M773 359H782M67 416H58M773 416H782" stroke="#ff7357" stroke-width="3"/><path d="M69 49a3 3 0 1 0 6 0a3 3 0 1 0-6 0M127 49a3 3 0 1 0 6 0a3 3 0 1 0-6 0M185 49a3 3 0 1 0 6 0a3 3 0 1 0-6 0M243 49a3 3 0 1 0 6 0a3 3 0 1 0-6 0M301 49a3 3 0 1 0 6 0a3 3 0 1 0-6 0M359 49a3 3 0 1 0 6 0a3 3 0 1 0-6 0M417 49a3 3 0 1 0 6 0a3 3 0 1 0-6 0M475 49a3 3 0 1 0 6 0a3 3 0 1 0-6 0M533 49a3 3 0 1 0 6 0a3 3 0 1 0-6 0M591 49a3 3 0 1 0 6 0a3 3 0 1 0-6 0M649 49a3 3 0 1 0 6 0a3 3 0 1 0-6 0M707 49a3 3 0 1 0 6 0a3 3 0 1 0-6 0M765 49a3 3 0 1 0 6 0a3 3 0 1 0-6 0M66 74a3 3 0 1 0 6 0a3 3 0 1 0-6 0M66 131a3 3 0 1 0 6 0a3 3 0 1 0-6 0M66 188a3 3 0 1 0 6 0a3 3 0 1 0-6 0M66 245a3 3 0 1 0 6 0a3 3 0 1 0-6 0M66 302a3 3 0 1 0 6 0a3 3 0 1 0-6 0M66 359a3 3 0 1 0 6 0a3 3 0 1 0-6 0M66 416a3 3 0 1 0 6 0a3 3 0 1 0-6 0M768 74a3 3 0 1 0 6 0a3 3 0 1 0-6 0M768 131a3 3 0 1 0 6 0a3 3 0 1 0-6 0M768 188a3 3 0 1 0 6 0a3 3 0 1 0-6 0M768 245a3 3 0 1 0 6 0a3 3 0 1 0-6 0M768 302a3 3 0 1 0 6 0a3 3 0 1 0-6 0M768 359a3 3 0 1 0 6 0a3 3 0 1 0-6 0M768 416a3 3 0 1 0 6 0a3 3 0 1 0-6 0" fill="#14264b"/>
+          <path d="M12 6H828V530H804V30H36V530H12z" fill="#14264b"/><path d="M18 12H822V17H18z" fill="#3b5690"/><path d="M18 17h5V524h-5z" fill="#3b5690"/>
+          <path d="M6 526H42V538H6zM798 526H834V538H798z" fill="#0c1833"/>
+          <ellipse cx="604" cy="524" rx="18" ry="4.500" fill="#14532a" opacity=".5"/><circle cx="592" cy="514" r="11" fill="#fff"/><path d="M592 525a11 11 0 0 0 10-17 13 13 0 0 1-19 13 11 11 0 0 0 9 4z" fill="#cfd8e6"/>
+        </svg><img src="img/shots.webp" alt="The Shots screen with carry, speed, spin, and launch numbers" width="960" height="540" loading="lazy"></div>
+      <div>
+        <h2>The best practice is the kind you can’t put down</h2>
+        <p>The drill that changes your game is the one you’re still doing next month. That’s a lot easier when there are goblins involved.</p>
+        <p>Hitting ball after ball at the range with the same club teaches you to hit that one shot. Here, every turn asks for something different: a new target, a new distance, a new problem to solve. That’s much closer to real golf, and much better practice.</p>
+        <p>There are games that build speed, distance control, launch, accuracy, and nerve. You’ll be too busy trying to win to notice you’re working on any of it. When you do get curious, every shot’s real numbers are waiting on the Shots screen.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="setup" id="setup">
+    <div class="wrap">
+      <h2>Playing in three steps</h2>
+      <ol>
+        <li><h3>Unzip and run</h3><p>Download the zip, unzip it on the Windows PC that runs your projector, and open SimGolfArcade.exe. There’s no installer and no account.</p></li>
+        <li><h3>Connect your Mevo+</h3><p>Join the Mevo+’s own Wi-Fi network, or have both on your home Wi-Fi and enter its address in Settings.</p></li>
+        <li><h3>Pick a game and swing</h3><p>Add your players, choose a distance, and hit. Enter the size of your projected picture and hitting bay once, and every game fits your setup.</p></li>
+      </ol>
+      <div class="get">
+        <div><h3>Free to download</h3><p id="file">Windows, 64-bit. Unzip and play.</p></div>
+        <a class="btn" href="https://github.com/kl534/sim-arcade/releases/latest/download/SimGolfArcade-win64.zip">Download for Windows</a>
+      </div>
+      <p class="small-print">The app isn’t code-signed yet, so Windows SmartScreen will ask the first time you open it: choose <b>More info</b>, then <b>Run anyway</b>. Only do that with a copy from this page. <a href="https://github.com/kl534/sim-arcade/releases">All versions, notes, and checksums</a></p>
+    </div>
+  </section>
+
+  <section class="club" id="discord">
+    <div class="wrap">
+      <div><h2>Come and hang out</h2><p>Join the Discord to share your best shots, get help with your setup, and suggest the next game.</p></div>
+      <a class="btn" href="https://discord.gg/7thf52ng">Join the Discord</a>
+    </div>
+  </section>
+
+  <section class="faq" id="faq">
+    <div class="wrap">
+      <h2>Good questions</h2>
+      <div class="qs">
+      <details open><summary>Which launch monitors work?</summary><p>The FlightScope Mevo+. Other launch monitors aren’t supported yet.</p></details>
+      <details><summary>Do I need a projector?</summary><p>It’s made for one: you hit straight at the picture on your impact screen. It runs on any display connected to your PC, so you can also watch on a TV or monitor beside your net. Just don’t hit towards it.</p></details>
+      <details><summary>Can I try it without a launch monitor?</summary><p>Yes. Choose the simulator in Settings, start any game, and press Space to hit. It’s a good way to see the games before you set up the bay.</p></details>
+      <details><summary>Do I need the Pro Package?</summary><p>Not for the games’ ball flight. Club numbers, such as the club speed option in One-Up, depend on what your Mevo+ reports, and full club data needs FlightScope’s Pro Package.</p></details>
+      <details><summary>Will it run on my PC?</summary><p>It needs 64-bit Windows. The games are 3D, so a better graphics card helps. If it feels slow, switch Graphics to Fast in Settings.</p></details>
+      <details><summary>Is there a Mac version?</summary><p>Not yet. It’s Windows only for now.</p></details>
+      <details><summary>How do I update?</summary><p>Download the new zip and replace the old folder. Your players, scores, and settings are stored separately, so they stay.</p></details>
+      <details><summary>Where do I report a bug or suggest a game?</summary><p>Tell us on <a href="https://discord.gg/7thf52ng">Discord</a>.</p></details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><b>Sim Golf Arcade</b> is an independent project. It isn’t made, endorsed, or supported by FlightScope. FlightScope and Mevo+ are trademarks of their owner.</p>
+    <p><a href="https://discord.gg/7thf52ng">Discord</a> <a href="https://github.com/kl534/sim-arcade/releases">Releases</a></p>
+  </div>
+</footer>
+<script src="site.js"></script>
+</body>
+</html>
