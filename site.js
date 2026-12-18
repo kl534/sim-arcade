@@ -23,12 +23,14 @@ chips.forEach(chip => chip.addEventListener("click", () => {
   for (const card of grid.children) card.hidden = !!f && !card.dataset.g.split(" ").includes(f);
 }));
 
-// The current version, from GitHub. Without it the page reads fine as it is.
+// The current version, from GitHub: the download buttons get the latest zip (its name has the version in it, e.g.
+// SimGolfArcade-v0.3.0-win64.zip). Without it the buttons open the latest release's page, which reads fine as it is.
 fetch("https://api.github.com/repos/kl534/sim-arcade/releases/latest")
   .then(r => r.ok ? r.json() : Promise.reject())
   .then(r => {
-    const zip = r.assets.find(a => a.name === "SimGolfArcade-win64.zip");
+    const zip = r.assets.find(a => /^SimGolfArcade(-v[0-9][^/]*)?-win64\.zip$/.test(a.name));
     if (!zip) return;
+    for (const link of document.querySelectorAll("[data-download]")) link.href = zip.browser_download_url;
     const size = Math.round(zip.size / 1e6);
     document.getElementById("version").textContent = `${r.tag_name} · ${size} MB`;
     document.getElementById("file").textContent = `${r.tag_name} for 64-bit Windows, ${size} MB. Unzip and play.`;
