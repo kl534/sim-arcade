@@ -24,7 +24,7 @@ chips.forEach(chip => chip.addEventListener("click", () => {
 }));
 
 // The current version, from GitHub: the download buttons get the latest zip (its name has the version in it, e.g.
-// SimGolfArcade-v0.3.0-win64.zip). Without it the buttons open the latest release's page, which reads fine as it is.
+// SimGolfArcade-v2026.12.1-win64.zip). Without it the buttons open the latest release's page, which reads fine as it is.
 fetch("https://api.github.com/repos/kl534/sim-arcade/releases/latest")
   .then(r => r.ok ? r.json() : Promise.reject())
   .then(r => {
