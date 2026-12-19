@@ -8,5 +8,5 @@ with a GSPro connector such as Square Golf.
 This repository holds the website and the downloads. Found a bug, or have an idea for a game?
 Tell us on [Discord](https://discord.gg/D5VMaBKDSp).
 
-Sim Golf Arcade is an independent project. It isn't made, endorsed, or supported by FlightScope, Square Golf, GSPro or
-any other launch monitor or simulator maker.
+Sim Golf Arcade is an independent project. It isn't made, endorsed, or supported by FlightScope, Square Golf, GSPro,
+or any other launch monitor or simulator maker.
