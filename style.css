@@ -68,8 +68,10 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:4px solid var
 .card[hidden]{display:none}
 /* All games, three a row: a lone card on the last row sits in the middle. */
 .grid.all .card:last-child:nth-child(3n+1){grid-column:3/span 2}
+/* Two on the last row: they sit in the middle too. */
+.grid.all .card:nth-last-child(2):nth-child(3n+1){grid-column:2/span 2}
 .card{position:relative}
-.soon{position:absolute;top:12px;left:12px;z-index:1;padding:5px 11px;background:var(--sun);color:var(--ink);border:3px solid var(--line);border-radius:999px;font-weight:800;font-size:14px}
+.soon,.new{position:absolute;top:12px;left:12px;z-index:1;padding:5px 11px;background:var(--sun);color:var(--ink);border:3px solid var(--line);border-radius:999px;font-weight:800;font-size:14px}
 .card img{width:100%;aspect-ratio:16/9;object-fit:cover;border-bottom:3px solid var(--line)}
 .card div{display:flex;flex-direction:column;flex:1;padding:18px 20px 20px}
 .card p{margin:8px 0 14px;font-size:16.5px}
@@ -107,11 +109,11 @@ footer a{margin-right:20px;display:inline-block;padding:6px 0}
   .sky g{display:none}
   .hero .wrap,.feature .wrap,.feature .flip,.faq .wrap{grid-template-columns:minmax(0,1fr)}
   .feature .flip .encl{order:0}
-  .card,.grid.all .card:last-child:nth-child(3n+1){grid-column:span 3}
+  .card,.grid.all .card:last-child:nth-child(3n+1),.grid.all .card:nth-last-child(2):nth-child(3n+1){grid-column:span 3}
 }
 @media(max-width:680px){
   .nav nav a:not(.btn){display:none}
-  .card,.grid.all .card:last-child:nth-child(3n+1){grid-column:1/-1}
+  .card,.grid.all .card:last-child:nth-child(3n+1),.grid.all .card:nth-last-child(2):nth-child(3n+1){grid-column:1/-1}
   .setup ol{grid-template-columns:minmax(0,1fr)}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
