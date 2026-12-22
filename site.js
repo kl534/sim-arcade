@@ -36,3 +36,80 @@ fetch("https://api.github.com/repos/kl534/sim-arcade/releases/latest")
     document.getElementById("file").textContent = `${r.tag_name} for 64-bit Windows, ${size} MB. Unzip and play.`;
   })
   .catch(() => {});
+
+// Clips: every game card plays a short silent clip of the game, from img/clips/NAME.mp4 (NAME is the card picture's
+// name). On a mouse the clip previews on hover, in place of the picture; a click or tap (or Enter) opens it larger, with
+// previous and next to go through the games. The clips load only when watched, so the page costs the same as before.
+(() => {
+  const cards = [...document.querySelectorAll(".card")].filter(c => c.querySelector("img"));
+  const calm = matchMedia("(prefers-reduced-motion: reduce)");
+  const mouse = matchMedia("(hover: hover) and (pointer: fine)");
+  const make = (name, poster, extra = {}) => {
+    const v = document.createElement("video");
+    Object.assign(v, { muted: true, loop: true, playsInline: true, preload: "auto", poster, ...extra });
+    v.setAttribute("muted", "");
+    v.src = `img/clips/${name}.mp4`;
+    return v;
+  };
+  const info = card => {
+    const img = card.querySelector("img");
+    return { card, img, title: card.querySelector("h3").textContent, name: img.getAttribute("src").match(/([^/]+)\.webp$/)[1] };
+  };
+
+  // The lightbox.
+  const box = document.createElement("dialog");
+  box.className = "lightbox";
+  box.innerHTML = `<div class="stage"></div><p class="cap"><b></b><span>Clip from the game, played with the simulator</span></p>
+    <div class="bar"><button type="button" data-go="-1">← Previous</button><a class="btn" data-download href="https://github.com/kl534/sim-arcade/releases/latest">Download free</a><button type="button" data-go="1">Next →</button></div>
+    <button type="button" class="x" aria-label="Close">×</button>`;
+  document.body.append(box);
+  const stage = box.querySelector(".stage");
+  let at = 0;
+  const open = i => {
+    const shown = cards.filter(c => !c.hidden);
+    const n = shown.length;
+    at = (i + n) % n;
+    const g = info(shown[at]);
+    box.dataset.at = cards.indexOf(shown[at]);
+    stage.replaceChildren(make(g.name, g.img.src, { autoplay: !calm.matches, controls: calm.matches }));
+    box.querySelector("b").textContent = g.title;
+    box.querySelector("[data-download]").href = document.querySelector("[data-download]").href;
+    if (!box.open) box.showModal();
+    const v = stage.firstChild;
+    if (!calm.matches) v.play().catch(() => {});
+  };
+  const step = d => {
+    const shown = cards.filter(c => !c.hidden);
+    open(shown.indexOf(cards[box.dataset.at]) + d);
+  };
+  box.addEventListener("click", e => {
+    if (e.target.closest(".x") || e.target === box) box.close();
+    else if (e.target.dataset.go) step(+e.target.dataset.go);
+    else if (e.target.matches("video") && !calm.matches) e.target.paused ? e.target.play() : e.target.pause();
+  });
+  box.addEventListener("keydown", e => {
+    if (e.key === "ArrowLeft") step(-1);
+    if (e.key === "ArrowRight") step(1);
+  });
+  box.addEventListener("close", () => stage.replaceChildren());
+
+  for (const card of cards) {
+    const g = info(card);
+    const b = document.createElement("button");
+    b.type = "button";
+    b.className = "clip";
+    b.setAttribute("aria-label", `Watch ${g.title} in action`);
+    g.img.replaceWith(b);
+    b.append(g.img, Object.assign(document.createElement("span"), { className: "watch", textContent: "▶ Watch" }));
+    b.addEventListener("click", () => open(cards.filter(c => !c.hidden).indexOf(card)));
+    let preview;
+    b.addEventListener("pointerenter", e => {
+      if (e.pointerType !== "mouse" || !mouse.matches || calm.matches || preview) return;
+      preview = make(g.name, g.img.src, { autoplay: true });
+      preview.className = "preview";
+      b.append(preview);
+      preview.play().catch(() => {});
+    });
+    b.addEventListener("pointerleave", () => { preview?.remove(); preview = null; });
+  }
+})();

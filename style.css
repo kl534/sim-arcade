@@ -117,3 +117,22 @@ footer a{margin-right:20px;display:inline-block;padding:6px 0}
   .setup ol{grid-template-columns:minmax(0,1fr)}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
+
+/* Clips: a game card's picture is a button that plays the game. */
+.clip{position:relative;display:block;width:100%;padding:0;border:0;background:none;cursor:pointer;font:inherit;color:inherit}
+.clip .preview{position:absolute;left:0;top:0;width:100%;height:calc(100% - 3px);object-fit:cover;background:#000}
+.watch{position:absolute;z-index:1;right:12px;bottom:15px;padding:5px 12px;background:#fff;color:var(--ink);border:3px solid var(--line);border-radius:999px;font:800 14px/1.2 Nunito,sans-serif;transition:background .15s}
+.clip:hover .watch,.clip:focus-visible .watch{background:var(--sun)}
+.clip:focus-visible{outline:4px solid var(--sun);outline-offset:-4px}
+.lightbox{width:min(960px,calc(100vw - 24px));max-height:calc(100vh - 24px);padding:0;overflow:auto;background:#fff;color:var(--ink);border:3px solid var(--line);border-radius:8px}
+.lightbox::backdrop{background:rgba(10,20,40,.78)}
+.lightbox .stage{background:#000;border-bottom:3px solid var(--line);line-height:0}
+.lightbox video{display:block;width:100%;aspect-ratio:16/9;cursor:pointer}
+.lightbox .cap{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline;margin:0;padding:14px 20px 4px}
+.lightbox .cap b{font:800 22px/1.2 Nunito,sans-serif}
+.lightbox .cap span{font-size:15px}
+.lightbox .bar{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center;padding:10px 20px 18px}
+.lightbox .bar>button{min-height:44px;padding:6px 16px;background:#fff;color:var(--ink);font:800 16px/1.2 Nunito,sans-serif;border:3px solid var(--line);border-radius:999px;cursor:pointer}
+.lightbox .bar>button:hover{background:var(--sun)}
+.lightbox .x{position:absolute;top:10px;right:10px;width:44px;height:44px;padding:0;background:#fff;color:var(--ink);font:800 28px/1 Nunito,sans-serif;border:3px solid var(--line);border-radius:50%;cursor:pointer}
+.lightbox .x:hover{background:var(--sun)}
